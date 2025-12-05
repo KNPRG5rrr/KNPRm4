@@ -137,5 +137,5 @@ function sendMessage(){
     msgInput.value='';
 }
 </script>
-</body>
+</body> 
 </html>
